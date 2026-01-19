@@ -1,0 +1,8 @@
+# Application Test Properties
+
+auth:
+  password: password
+  salt: salt
+  iv: iv
+  password-des: password
+  iv-des: iv
